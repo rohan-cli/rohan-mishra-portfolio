@@ -110,7 +110,7 @@ export const PROJECTS = [
 // ── CONTACT SECTION ───────────────────────────────────────────
 export const CONTACT_EMAIL = 'rohan.mishra488@gmail.com';
 export const CONTACT_GITHUB = 'https://github.com/rohan-cli';
-export const CONTACT_LINKEDIN = 'www.linkedin.com/in/rohn-mishra';
+export const CONTACT_LINKEDIN = 'https://linkedin.com/in/rohn-mishra';
 export const CONTACT_TWITTER = 'https://twitter.com/rohan';
 
 // EmailJS Configuration (REPLACE WITH YOUR CREDENTIALS)
