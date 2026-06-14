@@ -93,7 +93,7 @@ export const PROJECTS = [
     title: 'Personal Portfolio',
     desc: 'This very portfolio — Angular 19, Apple glassmorphism design, scroll-snap reveal animations, and particle canvas.',
     tags: ['Angular', 'SCSS', 'EmailJS', 'Canvas API'],
-    github: 'https://github.com/rohan-cli/my-personal-portfolio',
+    github: 'https://github.com/rohan-cli/rohan-mishra-portfolio',
     demo: '',
     featured: true,
   },
@@ -110,7 +110,7 @@ export const PROJECTS = [
 // ── CONTACT SECTION ───────────────────────────────────────────
 export const CONTACT_EMAIL = 'rohan.mishra488@gmail.com';
 export const CONTACT_GITHUB = 'https://github.com/rohan-cli';
-export const CONTACT_LINKEDIN = 'https://www.linkedin.com/in/rohan';
+export const CONTACT_LINKEDIN = 'www.linkedin.com/in/rohn-mishra';
 export const CONTACT_TWITTER = 'https://twitter.com/rohan';
 
 // EmailJS Configuration (REPLACE WITH YOUR CREDENTIALS)
