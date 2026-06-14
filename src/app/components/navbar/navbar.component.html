@@ -1,0 +1,23 @@
+<nav class="navbar-glass" [class.scrolled]="isScrolled">
+  <div class="nav-container">
+    <a class="nav-brand" href="#hero">
+      <span class="brand-dot"></span>
+      <span class="brand-name">Rohan</span>
+    </a>
+
+    <div class="nav-links" [class.open]="menuOpen">
+      <a *ngFor="let link of navLinks; let i = index" [href]="'#' + link.id" class="nav-link"
+        [class.active]="activeSection === link.id" (click)="closeMenu()" [style.transition-delay]="(i * 0.05) + 's'">
+        {{ link.label }}
+      </a>
+    </div>
+
+    <div class="nav-actions">
+      <app-link-button href="#contact" label="Hire me" variant="glass">
+      </app-link-button>
+      <button class="hamburger" (click)="toggleMenu()" [class.open]="menuOpen" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>

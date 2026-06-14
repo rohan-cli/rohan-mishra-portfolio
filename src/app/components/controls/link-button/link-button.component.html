@@ -1,0 +1,10 @@
+<a 
+  [href]="href"
+  [target]="resolvedTarget"
+  [rel]="resolvedRel"
+  [class]="linkClass">
+  <span *ngIf="icon" class="icon">
+    <i [class]="icon"></i>
+  </span>
+  <span class="text">{{ label }}</span>
+</a>

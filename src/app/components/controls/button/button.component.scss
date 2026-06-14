@@ -1,0 +1,85 @@
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: none;
+
+  .icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    &.spinner {
+      i {
+        animation: spin 1s linear infinite;
+      }
+    }
+  }
+
+  .text {
+    white-space: nowrap;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  // Primary button
+  &.btn-primary {
+    background: linear-gradient(135deg, #2979ff, #2979ff);
+    color: white;
+    box-shadow: 0 4px 15px rgba(41, 121, 255, 0.3);
+
+    &:not(:disabled):hover {
+      box-shadow: 0 6px 20px rgba(41, 121, 255, 0.4);
+      transform: translateY(-2px);
+    }
+
+    &:not(:disabled):active {
+      transform: translateY(0);
+    }
+  }
+
+  // Secondary button
+  &.btn-secondary {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    &:not(:disabled):hover {
+      border-color: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, 0.05);
+    }
+  }
+
+  // Glass button
+  &.btn-glass {
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+
+    &:not(:disabled):hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

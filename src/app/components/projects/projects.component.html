@@ -1,0 +1,40 @@
+<section id="projects">
+  <div class="container">
+    <div class="section-header" appReveal>
+      <p class="section-eyebrow">Work</p>
+      <h2 class="section-title">Selected <em>Projects</em></h2>
+      <p class="section-subtitle" style="margin: 0 auto; text-align: center;">
+        A curated selection of things I've shipped.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card glass" *ngFor="let p of projects; let i = index" appReveal [revealDelay]="i * 0.1"
+        [class.featured]="p.featured">
+
+        <div class="project-top">
+          <span class="project-number">{{ (i + 1).toString().padStart(2, '0') }}</span>
+          <div class="project-links">
+            <app-icon-link *ngIf="p.demo" [href]="p.demo" icon="fas fa-external-link-alt" label="Live demo"
+              [newTab]="true">
+            </app-icon-link>
+            <app-icon-link *ngIf="p.github" [href]="p.github" icon="fab fa-github" label="GitHub" [newTab]="true">
+            </app-icon-link>
+          </div>
+        </div>
+
+        <div class="project-badge" *ngIf="p.featured">
+          <app-badge text="Featured" type="featured" [showDot]="false">
+          </app-badge>
+        </div>
+
+        <h3 class="project-title">{{ p.title }}</h3>
+        <p class="project-desc">{{ p.desc }}</p>
+
+        <div class="project-tags">
+          <span class="tag" *ngFor="let t of p.tags">{{ t }}</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

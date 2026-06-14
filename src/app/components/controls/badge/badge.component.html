@@ -1,0 +1,7 @@
+<div [class]="badgeClass">
+  <span *ngIf="showDot" class="badge-dot"></span>
+  <span *ngIf="icon" class="badge-icon">
+    <i [class]="icon"></i>
+  </span>
+  <span class="badge-text">{{ text }}</span>
+</div>

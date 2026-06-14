@@ -1,0 +1,66 @@
+<section id="contact">
+  <div class="container">
+    <div class="contact-wrap">
+
+      <div class="contact-left" appReveal>
+        <p class="section-eyebrow">Get in touch</p>
+        <h2 class="section-title">Let's build something<br><span class="gradient-text">great together</span></h2>
+        <p class="section-subtitle" style="margin-top: 0.5rem;">
+          Whether it's a new project, a collaboration, or just a hello —
+          my inbox is always open.
+        </p>
+
+        <div class="contact-info" appReveal [revealDelay]="0.2">
+          <a [href]="'mailto:' + contactEmail" class="contact-link">
+            <i class="fas fa-envelope"></i>
+            <span>{{ contactEmail }}</span>
+          </a>
+          <div class="social-links">
+            <app-icon-link [href]="contactGithub" icon="fab fa-github" label="GitHub" variant="glass" [newTab]="true">
+            </app-icon-link>
+            <app-icon-link [href]="contactLinkedin" icon="fab fa-linkedin-in" label="LinkedIn" variant="glass"
+              [newTab]="true">
+            </app-icon-link>
+            <app-icon-link [href]="contactTwitter" icon="fab fa-twitter" label="Twitter" variant="glass"
+              [newTab]="true">
+            </app-icon-link>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact form -->
+      <div class="glass contact-form-wrap" appReveal revealDirection="right" [revealDelay]="0.15">
+        <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" novalidate>
+          <div class="form-row">
+            <app-input-text label="Name" [placeholder]="placeholders.name" [control]="f['name']"
+              [errorMessages]="{ required: errors.nameRequired }" [submitted]="submitted">
+            </app-input-text>
+
+            <app-input-text label="Email" type="email" [placeholder]="placeholders.email" [control]="f['email']"
+              [errorMessages]="{ required: errors.emailRequired, email: errors.emailInvalid }" [submitted]="submitted">
+            </app-input-text>
+          </div>
+
+          <app-input-text label="Subject" [placeholder]="placeholders.subject" [control]="f['subject']"
+            [submitted]="submitted">
+          </app-input-text>
+
+          <app-textarea label="Message" [placeholder]="placeholders.message" [control]="f['message']"
+            [errorMessages]="{ required: errors.messageRequired }" [submitted]="submitted" [rows]="5">
+          </app-textarea>
+
+          <app-button type="submit" variant="primary" label="Send message" loadingText="Sending…" [disabled]="sending"
+            [loading]="sending" icon="fas fa-paper-plane" loadingIcon="fas fa-circle-notch">
+          </app-button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" appReveal [revealDelay]="0.3">
+      <p>Designed & built by <strong>Rohan</strong> · {{ year }}</p>
+    </footer>
+
+  </div>
+</section>

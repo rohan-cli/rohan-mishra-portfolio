@@ -1,0 +1,45 @@
+<section id="about">
+  <div class="container">
+
+    <div class="about-grid">
+      <!-- Left: text -->
+      <div class="about-text">
+        <p class="section-eyebrow" appReveal>About me</p>
+        <h2 class="section-title" appReveal [revealDelay]="0.1">
+          Building things<br><em>people love</em> to use
+        </h2>
+        <p class="section-subtitle" appReveal [revealDelay]="0.2">
+          I'm Rohan, a Frontend developer based in India. I specialise in crafting
+          fast, accessible, and beautiful web applications using Angular and modern
+          TypeScript patterns.
+        </p>
+        <p class="section-subtitle" appReveal [revealDelay]="0.3" style="margin-top: 1rem;">
+          When I'm not pushing pixels, I'm exploring distributed systems, contributing
+          to open source, or brewing a decent pour-over.
+        </p>
+
+        <div class="about-tags" appReveal [revealDelay]="0.4">
+          <span class="tag tag-blue">Angular 19</span>
+          <span class="tag tag-cyan">TypeScript</span>
+          <span class="tag tag-teal">NgRx</span>
+          <span class="tag tag-purple">RxJS</span>
+          <span class="tag">SCSS</span>
+          <span class="tag">REST APIs</span>
+        </div>
+      </div>
+
+      <!-- Right: glass cards grid -->
+      <div class="about-cards">
+        <div class="glass about-card stagger-1" appReveal revealDirection="right" [revealDelay]="0.15"
+          *ngFor="let card of cards">
+          <div class="card-icon">
+            <i [class]="'fas fa-' + card.icon"></i>
+          </div>
+          <h4>{{ card.title }}</h4>
+          <p>{{ card.desc }}</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
